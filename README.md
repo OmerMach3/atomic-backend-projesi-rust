@@ -1,6 +1,6 @@
 # Drag Race Backend
 
-WebSocket tabanlı yarış sunucusu. Uygulama `0.0.0.0:8080` adresinde çalışır.
+WebSocket tabanlı yarış sunucusu. 
 
 ## Katmanlar
 
